@@ -1,0 +1,21 @@
+#smoke-timer-overlay {
+    position: fixed;
+    bottom: 20px;  /* Change to top:20px; for top corner */
+    right: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    font-family: sans-serif;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    z-index: 999999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    cursor: pointer;
+  }
+  
+  #smoke-timer-overlay small {
+    display: block;
+    font-size: 10px;
+    color: #ccc;
+  }
+  

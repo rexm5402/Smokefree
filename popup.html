@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Smoke-Free Timer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Since last cigarette</h1>
+
+    <div id="timer" class="timer">00d 00h 00m 00s</div>
+    <div id="since" class="since">Last reset: —</div>
+
+    <button id="smokedBtn" class="btn danger">I smoked</button>
+    <button id="setBtn" class="btn ghost">Set last time…</button>
+
+    <details class="help">
+      <summary>How this works</summary>
+      <p>This timer stores a single timestamp (the last time you smoked) in your browser. It
+         updates every second when this popup is open. The corner overlay runs on all pages.</p>
+    </details>
+  </main>
+
+  <dialog id="setDialog">
+    <form method="dialog" class="dialog-card">
+      <h2>Set last cigarette time</h2>
+      <label>
+        Choose date/time (local):
+        <input id="datetime" type="datetime-local" />
+      </label>
+      <div class="row">
+        <button value="cancel" class="btn ghost">Cancel</button>
+        <button id="applySet" value="ok" class="btn">Apply</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="popup.js" defer></script>
+</body>
+</html>
